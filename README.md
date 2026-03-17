@@ -1,6 +1,8 @@
-# new_flutter
+# TUGAS 2 PPB
 
-A new Flutter project.
+Link Tree : https://miro.com/app/board/uXjVJA0JLR8=/?share_link_id=927601356355
+
+
 
 ## Getting Started
 
