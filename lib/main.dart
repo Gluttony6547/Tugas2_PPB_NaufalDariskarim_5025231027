@@ -48,7 +48,7 @@ class _MyHomePageState extends State<MyHomePage> {
         title: const Text('My First App', style: TextStyle(fontWeight: FontWeight.bold)),
         centerTitle: true,
       ),
-      // SingleChildScrollView agar layar tidak error 'Overflow' saat di-scroll
+      // SingleChildScrollView biar layar ngga error 'Overflow' saat di-scroll
       body: SingleChildScrollView(
         child: Padding(
           padding: const EdgeInsets.all(16.0),
