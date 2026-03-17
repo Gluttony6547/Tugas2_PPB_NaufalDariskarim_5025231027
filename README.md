@@ -2,6 +2,7 @@
 
 Link Tree : https://miro.com/app/board/uXjVJA0JLR8=/?share_link_id=927601356355
 
+Tampilan : <img width="556" height="981" alt="image" src="https://github.com/user-attachments/assets/378e2cba-25d4-48bf-826b-391d45b983af" />
 
 
 ## Getting Started
